@@ -1,0 +1,68 @@
+# Composer
+/vendor/
+composer.phar
+composer.lock
+
+# PHPUnit
+/.phpunit.cache/
+/.phpunit.result.cache
+.phpunit.cache
+phpunit.xml.bak
+
+# Otros cachés y artefactos PHP
+/.php-cs-fixer.cache
+/.phpcs.cache
+/.phpstan.cache
+/build/
+/coverage/
+*.log
+
+# IDEs: JetBrains (PhpStorm / IntelliJ)
+/.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDEs: Visual Studio Code
+/.vscode/
+*.code-workspace
+
+# IDEs: otros
+/.fleet/
+/.zed/
+/nbproject/
+/.settings/
+/.project
+/.buildpath
+
+# Editores
+*.swp
+*.swo
+*~
+.\#*
+\#*\#
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# Entornos locales
+.env
+.env.local
+.env.*.local
